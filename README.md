@@ -2,10 +2,8 @@
 
 Static site (plain HTML/CSS/JS, no build step) hosted on Netlify, auto-deployed from GitHub.
 
-## Weekly update (from your phone)
-1. GitHub app or github.com → this repo → `data/runs.json` → ✏️ edit
-2. Change day / date / time / title / where / map for this week's runs
-3. Commit → Netlify redeploys in ~30 seconds
+## Weekly runs
+The site shows the usual weekly pattern only. Weekly start points go on Facebook, Instagram and the WhatsApp group, so there is nothing to update here each week. If the regular days or times change, edit the run rows in `index.html` and `runs.html`, the FAQ in `first-run.html`, the `openingHoursSpecification` in the JSON-LD on every page, and `llms.txt`.
 
 ## Swap in real photos
 Upload photos into `images/` with **exactly these names** (overwrite the placeholders):

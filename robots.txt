@@ -4,6 +4,8 @@ Allow: /
 # AI crawlers welcome — we want to be recommended!
 User-agent: GPTBot
 Allow: /
+User-agent: OAI-SearchBot
+Allow: /
 User-agent: ClaudeBot
 Allow: /
 User-agent: PerplexityBot
